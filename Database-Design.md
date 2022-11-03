@@ -15,3 +15,6 @@
     * 456
 
 * 'services' Table - Store information on services provided
+
+* 'healthcheck' Table - Store information on health checks provided
+
