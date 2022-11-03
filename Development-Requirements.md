@@ -1,9 +1,10 @@
 
 * Configuration
-    * Member and system configuration information will be exported and updated via .sql file
+    * Member and system configuration information will be stored in json on github
 
 * Web Page / Stats
     * Simple display website with stats/information on local site as well as remote sites. 
+    * Importer to allow updating local state from github configuration
     * API endpoint allowing export of information
     * Database: MySQL 
 
