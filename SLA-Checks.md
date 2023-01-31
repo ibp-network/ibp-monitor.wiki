@@ -1,12 +1,23 @@
+The members agree to the following SLA.
 
+The [SLA Monitor](https://github.com/dotsama-ibp/dotsama-ibp/tree/main/monitor) will test for these conditions periodically. Failure to meet the SLA would result in loss of 'points', which could affect the member payments and/or membership.
 
-Please add additional tests for each node:
+# Membership SLA
+
+## DOT & KSM Bond
+- each member is required to bond 5000 DOT &  KSM 
+
+# Technical SLA
+
+For each service, the following technical checks should be performed
 
 ## availability
+- target: 99.9% uptime
 - "ping" for network sockets (equivalents of: 30333, 9900, 9933, 9944)
 - syncing? is the node up-to-date?
 
 ## performance
+- target <100 ms
 - RPC connection, query
 - #peers (api.rpc.sytem.health)
 ```json
