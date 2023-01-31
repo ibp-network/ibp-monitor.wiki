@@ -66,6 +66,15 @@ version {
 
 ## security
 - `--rpc-methods="safe"`
+```js
+  const methods = await api.rpc.rpc.methods()
+  console.log('methods', methods.toHuman())
+  // list of exposed methods: includes system_peers !!
+  // THIS SHOULD FAIL
+  const peers = await api.rpc.system.peers()
+  console.log('peers', peers.toHuman())
+
+```
 
 ## other 
 - ssl certificate expired?
