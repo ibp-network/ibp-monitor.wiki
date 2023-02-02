@@ -1,0 +1,15 @@
+## IBP Monitors
+
+Each member could run a copy of the monitor. By running a monitor, members publishe their services via gossip to other monitors. Each monitor runs SLA checks on published services, and reports results via gossip. In this way, each instance of the monitor should have all the shared SLA data.
+
+- stake.plus - http://192.96.202.185:30001
+- metaspan - https://ibp-monitor.metaspan.io
+
+
+## Pull requests for boot nodes
+
+- stake.plus - https://github.com/paritytech/polkadot/pull/6159
+- helikon - https://github.com/paritytech/polkadot/pull/6240
+- turboflakes - https://github.com/paritytech/polkadot/pull/6628
+- gatotech - https://github.com/paritytech/polkadot/pull/6499
+- metaspan - https://github.com/paritytech/polkadot/pull/6499
