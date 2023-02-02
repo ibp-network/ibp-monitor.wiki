@@ -11,12 +11,19 @@ The [SLA Monitor](https://github.com/dotsama-ibp/dotsama-ibp/tree/main/monitor) 
 
 For each service, the following technical checks should be performed
 
-## availability
+## Boot node
+
+- test connection via peer.dial (+ make rpc call over P2P?)
+- security checks - same as RPC node
+
+## RPC node
+
+### availability
 - target: 99.9% uptime
 - "ping" for network sockets (equivalents of: 30333, 9900, 9933, 9944)
 - syncing? is the node up-to-date?
 
-## performance
+### performance
 - target <100 ms
 - RPC connection, query
 - #peers (api.rpc.sytem.health)
@@ -28,7 +35,7 @@ For each service, the following technical checks should be performed
 }
 ```
 
-## reliability
+### reliability
 - software version - get from telemetry
 - (get this from the latest release from paritytech/polkadot)
 ```bash
@@ -64,7 +71,7 @@ version {
 }
 ```
 
-## security
+### security
 - `--rpc-methods="safe"`
 ```js
   const methods = await api.rpc.rpc.methods()
@@ -76,6 +83,6 @@ version {
 
 ```
 
-## other 
+### other 
 - ssl certificate expired?
 - 
