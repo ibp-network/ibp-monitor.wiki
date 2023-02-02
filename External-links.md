@@ -5,6 +5,8 @@ Each member could run a copy of the monitor. By running a monitor, members publi
 - stake.plus - http://192.96.202.185:30001
 - metaspan - https://ibp-monitor.metaspan.io
 
+Code for the monitor is open source [here](https://github.com/dotsama-ibp/dotsama-ibp/tree/main/monitor)
+
 
 ## Pull requests for boot nodes
 
