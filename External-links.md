@@ -10,7 +10,7 @@ Code for the monitor is open source [here](https://github.com/dotsama-ibp/dotsam
 
 ## Pull requests for boot nodes
 
-## Stake.Plus
+### Stake.Plus
 P2: Westend, Kusama, Polkadot - https://github.com/paritytech/polkadot/pull/6159
 P4: Westmint, Statemine, Statemint, Collectives-Polkadot - https://github.com/paritytech/cumulus/pull/2176
 Collectives-Westend, Bridge-Hub-Kusama - https://github.com/paritytech/cumulus/pull/2201
