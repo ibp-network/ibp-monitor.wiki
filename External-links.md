@@ -18,4 +18,7 @@ Code for the monitor is open source [here](https://github.com/dotsama-ibp/dotsam
 - helikon - https://github.com/paritytech/polkadot/pull/6240
 - turboflakes - https://github.com/paritytech/polkadot/pull/6628
 - gatotech - https://github.com/paritytech/polkadot/pull/6499
+
 - metaspan - https://github.com/paritytech/polkadot/pull/6499
+- metaspan - parachains - https://github.com/paritytech/cumulus/pull/2218
+- metaspan - encointer - https://github.com/encointer/encointer-parachain/pull/163
