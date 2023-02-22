@@ -15,13 +15,17 @@ Code for the monitor is open source [here](https://github.com/dotsama-ibp/dotsam
 - Stake.Plus - Collectives-Westend, Bridge-Hub-Kusama - https://github.com/paritytech/cumulus/pull/2201
 - Stake.Plus - Encointer-Kusama - https://github.com/encointer/encointer-parachain/pull/162
 
+
 - helikon - https://github.com/paritytech/polkadot/pull/6240
+
 
 - turboflakes - Westend, Kusama, Polkadot - https://github.com/paritytech/polkadot/pull/6628
 - turboflakes - Westmint, Statemine, Statemint - https://github.com/paritytech/cumulus/pull/2223
 - turboflakes - Encointer-Kusama - https://github.com/encointer/encointer-parachain/pull/164
 
+
 - gatotech - https://github.com/paritytech/polkadot/pull/6499
+
 
 - metaspan - https://github.com/paritytech/polkadot/pull/6499
 - metaspan - parachains - https://github.com/paritytech/cumulus/pull/2218
