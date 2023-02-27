@@ -23,6 +23,10 @@ Code for the monitor is open source [here](https://github.com/dotsama-ibp/dotsam
 - turboflakes - Westmint, Statemine, Statemint - https://github.com/paritytech/cumulus/pull/2223
 - turboflakes - Encointer-Kusama - https://github.com/encointer/encointer-parachain/pull/164
 
+- amforc - Westend - https://github.com/paritytech/polkadot/pull/6434
+- amforc - Polkadot, Kusama - https://github.com/paritytech/polkadot/pull/6077
+- amforc - Statemint, Collectives-DOT, Statemine, Bridgehub-KSM, Westmint, Collectives-WND - https://github.com/paritytech/cumulus/pull/2246
+- amforc - Encointer-KSM - https://github.com/encointer/encointer-parachain/pull/166
 
 - gatotech - https://github.com/paritytech/polkadot/pull/6499
 
